@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>To-do List</title>
+</head>
+<body>
+    <div class="container">
+        <p class="heading">To-Do List</p>
+        <div class="input_box">
+            <input type="text" id="item_name" placeholder="Enter Item Name">
+            <input type="text" id="date" placeholder="Deadline" onfocus="(this.type='date')" onblur="(this.type='text')" onfocusout="(this.type='text')">
+            <select id="priority">
+                <option value="" disabled selected>Priority</option>
+                <option value="high">High</option>
+                <option value="medium">Medium</option>
+                <option value="low">Low</option>
+            </select>
+            <button id="add_btn">Add Item</button>
+        </div>
+        <p class="today_list">Today’s TodoList</p>
+        <div class="today" id="today">
+            
+        </div>
+        <p class="future_list">Future’s TodoList</p>
+        <div class="future" id="future">
+            
+        </div>
+        <p class="completed_list">Completed TodoList</p>
+        <div class="completed" id="completed">
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
